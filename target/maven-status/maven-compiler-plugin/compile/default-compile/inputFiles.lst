@@ -1,0 +1,17 @@
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\ApiError.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\DataStore.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\DiscoveryResource.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\LinkedResourceNotFoundException.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\LinkedResourceNotFoundExceptionMapper.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\LoggingFilter.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\Room.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\RoomNotEmptyException.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\RoomNotEmptyExceptionMapper.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\RoomResource.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\Sensor.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\SensorReading.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\SensorReadingResource.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\SensorResource.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\SensorUnavailableException.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\SensorUnavailableExceptionMapper.java
+C:\Users\angie\Desktop\Computer Science Stuff\CLIENT_SERVER\CW\SmartCampusAPI\src\main\java\com\smartcampus\smartcampusapi\SmartCampusAPI.java
